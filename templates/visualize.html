@@ -1,0 +1,26 @@
+<!-- SRD Section 3.2 – Data Visualization Output -->
+<!-- This template renders the visualization page using Plotly.
+     It receives the chart HTML from the '/visualize' route in web_app.py
+     and displays it dynamically. Fulfills SRD requirements for visual output,
+     user engagement, and integration of external libraries. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Visualization</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Data Visualization</h1>
+
+    <!-- Render Plotly chart -->
+    <div>
+        {{ graph_html|safe }}
+    </div>
+
+    <hr>
+
+    <a href="/">Return to Homepage</a>
+</body>
+</html>

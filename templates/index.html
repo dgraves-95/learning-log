@@ -1,0 +1,19 @@
+<!-- SRD Section 2.2 – Frontend Interface -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Application – Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Welcome to the Web Application</h1>
+    <form action="/submit" method="POST">
+        <label for="user_input">Enter something:</label>
+        <input type="text" id="user_input" name="user_input" required>
+        <button type="submit">Submit</button>
+    </form>
+    <hr>
+    <a href="/visualize">View Data Visualization</a>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!-- SRD Section 2.3 – Form Output Display -->
+<!-- This template renders the result page after form submission.
+     It receives user input from the '/submit' route in web_app.py
+     and displays it for confirmation. Fulfills SRD requirements for
+     dynamic content rendering and user feedback. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Submission Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Form Submission Received</h1>
+
+    <p>You entered: <strong>{{ user_input }}</strong></p>
+
+    <hr>
+
+    <a href="/">Return to Homepage</a>
+</body>
+</html>
